@@ -1,4 +1,4 @@
-# OCTO STOCK | AI Agent Lab
+# ONTOLOGY STOCK | AI Agent Lab
 
 종목 인텔리전스 멀티에이전트 데모(단일 HTML).
 
